@@ -93,7 +93,3 @@ Networking exercises developed using Cisco Packet Tracer:
 - Build a professional technical portfolio
 
 ---
-
-📍 Barcelos,Braga - Portugal
-
-📫 Contact: carlosafv2@hotmail.com
